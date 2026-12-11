@@ -33,6 +33,7 @@
     "llegion": "Un panel de control nativo y rápido para Ollama: ejecuta, supervisa, mide y protege tus modelos locales desde una aplicación de escritorio o un terminal.",
     "pimpbox-rgb": "Controla tu iluminación OpenRGB desde una aplicación de escritorio o un terminal: vista previa en vivo, pintura de LED, zonas y perfiles.",
     "agents-OS": "Una plataforma de agentes de IA autoalojada y sin Python: backend en Rust, escritorio web en React y una pasarela LLM compatible con OpenAI, con Docker Compose.",
+    "allonzy": "Un ratón y un teclado para todos tus ordenadores: lleva el cursor más allá del borde de una pantalla para controlar el siguiente, entre Linux, Windows y macOS. Cifrado y con portapapeles compartido.",
     "more": "Saber más"
   },
   "footer": {

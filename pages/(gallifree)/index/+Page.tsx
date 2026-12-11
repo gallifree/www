@@ -86,7 +86,7 @@ export default function Page() {
             {[...PROJECTS, ...SITES].map((p, i) => (
               <motion.a
                 key={p.name}
-                href={`/${p.name}`}
+                href={"href" in p ? p.href : `/${p.name}`}
                 {...rise}
                 transition={{ delay: i * 0.1 }}
                 whileHover={{ y: -6 }}

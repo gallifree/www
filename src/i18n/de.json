@@ -33,6 +33,7 @@
     "llegion": "Ein schnelles, natives Kontrollpanel für Ollama: lokale Modelle per Desktop-App oder Terminal-Oberfläche starten, überwachen, benchmarken und absichern.",
     "pimpbox-rgb": "Steuere deine OpenRGB-Beleuchtung per Desktop-App oder Terminal-Oberfläche: Live-Vorschau, LED-Malerei, Zonen und Profile.",
     "agents-OS": "Eine selbst gehostete KI-Agenten-Plattform ohne Python: Rust-Backend, React-Web-Desktop und ein OpenAI-kompatibles LLM-Gateway, ausgeliefert mit Docker Compose.",
+    "allonzy": "Eine Maus und eine Tastatur für alle deine Computer: Schieb den Mauszeiger über den Bildschirmrand, um den nächsten zu steuern, zwischen Linux, Windows und macOS. Verschlüsselt, mit gemeinsamer Zwischenablage.",
     "more": "Mehr erfahren"
   },
   "footer": {

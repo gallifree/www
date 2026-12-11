@@ -78,9 +78,10 @@ docker compose up -d --build
 
 export type ProjectName = (typeof PROJECTS)[number]["name"];
 
-// Projects with their own site under pages/<name>/ (moved from their repos): home-page card only.
+// Projects with their own site, under pages/<name>/ (moved from their repos) or at `href`: home-page card only.
 export const SITES = [
   { name: "dicturs", tags: ["Rust", "whisper.cpp", "GUI", "TUI"] },
   { name: "llegion", tags: ["Rust", "Ollama", "egui", "ratatui"] },
   { name: "pimpbox-rgb", tags: ["Rust", "OpenRGB", "GUI", "TUI"] },
+  { name: "allonzy", tags: ["Rust", "QUIC", "egui", "ratatui"], href: "https://gallifree.github.io/allonzy/" },
 ] as const;
